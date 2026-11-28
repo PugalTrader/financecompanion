@@ -1,0 +1,8 @@
+{
+  "name": "Remix Dirham \u0026 Rupee — Family Finance Companion",
+  "description": "Dual-currency AED \u0026 INR household wealth and budget manager with two-way Google Sheets synchronization for husband and wife.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
